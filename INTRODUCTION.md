@@ -43,8 +43,8 @@ mechanically rather than by eyeball, and leaves a refresh record behind.
 
 ## Related
 
-- Upstream contract: the **update-layout-doc** command (NoizuPromptLingo
-  `commands/update-layout-doc.md`)
+- Upstream contract: the **update-layout-doc** command (the repo's
+  `update-layout-doc.md`)
 - Doc-family sibling: **nrp-arch-refresh** (declared forward reference)
 - Release lane handoff: **nrp-release-promote**
 - Manifest schema: **run-planner** (`references/plan-manifest-spec.md`)

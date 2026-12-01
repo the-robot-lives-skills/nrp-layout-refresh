@@ -6,7 +6,7 @@ description: Executable run plan refreshing a repo's docs/PROJ-LAYOUT.md back in
 # nrp-layout-refresh
 
 Brings a repo's layout documentation back to conformance with its real tree, gate by
-gate, with mechanical evidence. The manifest (`plan.yaml`, `noizu.run-plan/v1`) is
+gate, with mechanical evidence. The manifest (`plan.yaml`, `nrp.run-plan/v1`) is
 normative — this file orients; the runner executes from the manifest.
 
 ## The refresh lane (30 seconds)
@@ -49,7 +49,7 @@ normative — this file orients; the runner executes from the manifest.
 
 ## Upstream
 
-Promoted from the **update-layout-doc** command (NoizuPromptLingo
-`commands/update-layout-doc.md`); its maintenance guide is the structure contract this
-plan gates on. Variants (`npl-update-layout-doc`, `update-layout-v2`) exist but the
+Promoted from the **update-layout-doc** command (the repo's
+`update-layout-doc.md`); its maintenance guide is the structure contract this
+plan gates on. Variants (`update-layout-doc` fenced variant, `update-layout-v2`) exist but the
 canonical command is the source.

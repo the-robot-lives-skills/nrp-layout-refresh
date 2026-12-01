@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-layout-refresh
 title: Repo Layout Doc Refresh (PROJ-LAYOUT.md)
 description: >-
@@ -15,15 +15,15 @@ changelog:
   - version: 0.1.0
     date: 2026-09-16
     changes:
-      - "initial draft — promoted from the update-layout-doc command (NoizuPromptLingo commands/update-layout-doc.md) into an executable gated run"
+      - "initial draft — promoted from the update-layout-doc command (the update-layout-doc command) into an executable gated run"
       - "declared forward reference: plans[] names nrp-arch-refresh (doc-family sibling) before that plan exists — resolved when the sibling plan lands"
 
 x-sources: >-
-  Authored from: NoizuPromptLingo commands/update-layout-doc.md (canonical maintenance
+  Authored from: the update-layout-doc maintenance command (canonical
   guide — structure contract, size limits, extraction process, summary-sync rules,
-  maintenance checklist; variants commands/npl-update-layout-doc.md and
+  maintenance checklist; variants update-layout-doc fenced and
   commands/update-layout-v2.md exist but the canonical command is the source);
-  living example: trl-infra docs/PROJ-LAYOUT.md + docs/PROJ-LAYOUT.summary.md +
+  living example: the canonical repo's docs/PROJ-LAYOUT.md + docs/PROJ-LAYOUT.summary.md +
   docs/layout/; monorepo CLAUDE.md doc map (summaries-first disclosure).
 
 runs_dir: runs/{plan.name}/{run_id}
